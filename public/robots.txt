@@ -1,0 +1,12 @@
+# PLANTED ISSUES (ai_bots_allowed, sitemap): AI crawlers are blocked and no Sitemap line is given
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: *
+Allow: /
