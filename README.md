@@ -1,7 +1,7 @@
-# SEO Testing (Fernway)
+# SEO Testing repo (Fernway)
 
-A small Next.js site for a made-up product, broken on purpose to test Pierview's SEO audit and
-fixing agent. The planted issues are listed in `ISSUES.md`.
+An SEO testing site built with Next.js: the marketing site of Fernway, a calm weekly planner.
+Use it to try SEO audits and SEO fixing tools on a real, deployable Next.js website.
 
 ```
 npm install

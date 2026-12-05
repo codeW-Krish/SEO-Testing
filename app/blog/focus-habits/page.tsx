@@ -1,8 +1,3 @@
-// PLANTED ISSUES:
-// - canonical: points at the pricing page instead of this post
-// - images: no alt text
-// - structured_data: an FAQ section with no FAQPage schema, and no Article schema
-// - title_description: the description is far too long
 export const metadata = {
   title: "Five focus habits that actually stick | Fernway",
   description:

@@ -1,5 +1,3 @@
-// PLANTED ISSUE (title_description): no metadata at all, so the title is the bare site name,
-// the same as other pages, and there is no description
 
 const features = [
   ["⌘", "Quick capture", "From the menu bar or a shortcut"],
@@ -12,7 +10,6 @@ export default function Features() {
   return (
     <section className="hero">
       <div className="hero__words">
-        {/* PLANTED ISSUE (headings): two H1s on one page */}
         <h1 className="hero__line">Features</h1>
         <h1 className="hero__sub">Everything in Fernway, and nothing you will not use.</h1>
       </div>

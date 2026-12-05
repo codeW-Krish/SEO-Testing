@@ -1,6 +1,4 @@
 import Link from "next/link";
-
-// PLANTED ISSUE (indexable): a public pricing page told not to be indexed
 export const metadata = {
   title: "Pricing | Fernway",
   description: "Fernway is free for one person. Pro adds sync across devices and shared weeks for $6 a month.",

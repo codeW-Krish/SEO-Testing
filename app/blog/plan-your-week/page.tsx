@@ -1,8 +1,3 @@
-// PLANTED ISSUES:
-// - content_length: a thin post, well under 300 words
-// - canonical: none set
-// - structured_data: no Article schema
-// - title_description: the title is too short and the description is missing
 export const metadata = { title: "Plan" };
 
 export default function PlanYourWeek() {

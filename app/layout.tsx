@@ -4,8 +4,6 @@ import Link from "next/link";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-
-// PLANTED ISSUE (title_description): no default description, so any page without its own has none
 export const metadata: Metadata = {
   title: "Fernway",
 };
@@ -54,7 +52,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <nav>
                   <p>Read</p>
                   <Link href="/blog">Blog</Link>
-                  {/* PLANTED ISSUE (broken link): this page does not exist */}
                   <Link href="/resources">Resources</Link>
                 </nav>
                 <nav>
@@ -66,7 +63,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
           <div className="end__base">
             <span>© 2026 Fernway</span>
-            <span>A made-up product, built for SEO testing.</span>
+            <span>Made for calmer weeks.</span>
           </div>
         </footer>
       </body>

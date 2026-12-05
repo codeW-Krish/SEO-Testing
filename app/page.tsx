@@ -1,9 +1,5 @@
 import Link from "next/link";
-
-// PLANTED ISSUE (title_description): a title but no meta description
 export const metadata = { title: "Fernway, a calm weekly planner" };
-
-// PLANTED ISSUE (structured data): Organization schema with no @id and no url
 const organization = {
   "@context": "https://schema.org",
   "@type": "Organization",

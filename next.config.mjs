@@ -1,6 +1,5 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // PLANTED ISSUE (embed_policy): every page refuses to be embedded anywhere
   async headers() {
     return [
       {
