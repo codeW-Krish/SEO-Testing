@@ -10,7 +10,8 @@ export const metadata = {
 
 export default function About() {
   return (
-    <article className="article">
+    <article className="prose">
+      <span className="tag"><i />About</span>
       <h3>About us</h3>
       <p>Fernway is made by a small team that kept losing Mondays to planning. We wanted a planner that asks less of you.</p>
       <h3>Where we work</h3>

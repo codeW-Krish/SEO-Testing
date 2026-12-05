@@ -10,39 +10,86 @@ const organization = {
   name: "Fernway",
 };
 
+const features = [
+  ["⌘", "Quick capture", "From the menu bar or a shortcut"],
+  ["3", "Morning pick", "Three tasks, under a minute"],
+  ["→", "Gentle carry over", "Unfinished tasks move quietly"],
+  ["▦", "Week view", "Seven days on one screen"],
+  ["◷", "One reminder", "At the time you choose"],
+  ["✉", "Email forward", "Send a task from your inbox"],
+  ["⇄", "Sync", "Every device, with Pro"],
+  ["☰", "Shared weeks", "Plan with one other person"],
+];
+
 export default function Home() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }} />
+
       <section className="hero">
-        <span className="eyebrow">Fernway for Mac, Windows and the web</span>
-        <h1 className="display">Plan the week, <em>not</em> every minute.</h1>
-        <p className="lede">Fernway turns a messy task list into a calm week. Pick three things that matter each day and let the rest wait without guilt.</p>
-        <div className="actions">
-          <Link href="/pricing" className="btn btn--ink">Start free</Link>
-          <Link href="/features" className="btn btn--soft">See how it works</Link>
+        <div className="hero__words">
+          <Link href="/blog" className="pillnote">
+            <span className="pillnote__new">New</span>How to plan your week in ten minutes →
+          </Link>
+          <h1 className="hero__line">Fernway is a calm planner for a busy week.</h1>
+          <p className="hero__sub">Pick three things that matter each day and let the rest wait. Free for one person.</p>
+          <div className="hero__actions">
+            <Link href="/pricing" className="btn btn--ink">Start free</Link>
+            <Link href="/features" className="btn btn--soft">See features</Link>
+          </div>
+          <p className="fine">Version 2.4 · Mac, Windows and the web</p>
+        </div>
+        <div className="hero__frame hero__frame--wide">
+          <picture className="paint"><img src="/art/lilies.jpg" alt="" /></picture>
+          <div className="hero__window">
+            <img src="/week.svg" alt="The Fernway week view with three tasks picked for each day" width={880} height={520} />
+          </div>
         </div>
       </section>
 
-      <div className="frame">
-        <img src="/week.svg" alt="The Fernway week view with three tasks picked for each day" width={880} height={520} />
-      </div>
-
-      <section className="section">
-        <h2>Less planning. <span className="serif">More done.</span></h2>
-        <p>Most planners ask you to schedule everything. Fernway asks one question each morning: what are the three things that would make today a good day?</p>
-        <div className="grid">
-          <div className="card"><h3>Three a day</h3><p>A short daily list you can actually finish, picked from everything you have captured.</p></div>
-          <div className="card"><h3>A week at a glance</h3><p>See the whole week on one screen, and drag a task to another day when plans change.</p></div>
-          <div className="card"><h3>Quiet by default</h3><p>No badges, streaks or red counters. Fernway reminds you once, at the time you choose.</p></div>
+      <section className="block">
+        <div className="spot">
+          <div className="spot__words">
+            <span className="tag"><i />Morning pick</span>
+            <p className="spot__big">Three tasks a day. Done by four.</p>
+            <p className="spot__t">Each morning Fernway shows what you captured and asks one question: which three would make today a good day? The rest waits, without a red counter.</p>
+            <Link href="/features" className="more">How it works <span>→</span></Link>
+          </div>
+          <div className="spot__vis">
+            <picture className="paint paint--low"><img src="/art/meadow.jpg" alt="" /></picture>
+            <img src="/desk.svg" alt="A laptop on a desk showing the morning pick" width={680} height={380} />
+          </div>
+        </div>
+        <div className="spot spot--flip">
+          <div className="spot__words">
+            <span className="tag"><i />Quiet by default</span>
+            <p className="spot__big">No badges. No streaks. One reminder.</p>
+            <p className="spot__t">Fernway reminds you once, at the time you choose, then leaves you alone. Unfinished tasks move to tomorrow quietly.</p>
+          </div>
+          <div className="spot__vis">
+            <picture className="paint paint--left"><img src="/art/park.jpg" alt="" /></picture>
+            <img src="/timer.svg" alt="A ninety minute focus timer" width={680} height={380} />
+          </div>
         </div>
       </section>
 
-      <section className="section">
-        <h2>Loved by people with too many tabs open.</h2>
-        <div className="grid">
-          <div className="card card--me"><p>“I stopped rewriting my to-do list every morning. Three things, done by four.”</p><h3>Sam, product designer</h3></div>
-          <div className="card card--me"><p>“The first planner that does not make me feel behind on a Monday.”</p><h3>Priya, teacher</h3></div>
+      <section className="block">
+        <header className="feats__head">
+          <div className="feats__l">
+            <span className="tag"><i />Features</span>
+            <h2 className="feats__t">Everything you need,<br />nothing you will not use.</h2>
+            <p className="feats__sub">What Fernway does from the first day.</p>
+          </div>
+        </header>
+        <div className="flist">
+          <ul className="flist__g">
+            {features.map(([icon, title, sub]) => (
+              <li key={title} className="fl">
+                <span className="fl__ic" aria-hidden>{icon}</span>
+                <span className="fl__t"><b>{title}</b><small>{sub}</small></span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
     </>

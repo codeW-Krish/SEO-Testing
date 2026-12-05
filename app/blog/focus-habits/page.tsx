@@ -12,9 +12,10 @@ export const metadata = {
 
 export default function FocusHabits() {
   return (
-    <article className="article">
+    <article className="prose">
+      <span className="tag"><i />Blog</span>
       <h1>Five focus habits that actually stick</h1>
-      <p className="meta">November 24, 2026 · 6 min read</p>
+      <p className="fine">November 24, 2026 · 6 min read</p>
       <p>Most focus advice fails because it asks for a new life. These five habits ask for a few minutes. Each one is small enough to try tomorrow and keep for a year, and together they protect the hours where your best work happens.</p>
       <img src="/desk.svg" width={680} height={380} />
 

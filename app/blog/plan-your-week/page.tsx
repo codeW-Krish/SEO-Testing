@@ -7,9 +7,10 @@ export const metadata = { title: "Plan" };
 
 export default function PlanYourWeek() {
   return (
-    <article className="article">
+    <article className="prose">
+      <span className="tag"><i />Blog</span>
       <h1>How to plan your week in ten minutes</h1>
-      <p className="meta">December 1, 2026 · 2 min read</p>
+      <p className="fine">December 1, 2026 · 2 min read</p>
       <p>Planning a week does not need an hour. Set a timer for ten minutes on Sunday evening.</p>
       <h2>Empty your head</h2>
       <p>Write down everything on your mind for three minutes. Do not sort it yet.</p>
