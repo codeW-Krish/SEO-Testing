@@ -17,6 +17,7 @@ export default function Blog() {
       <span className="tag"><i />Blog</span>
       <h1>Notes on planning a calmer week.</h1>
       <p className="fine">From the people who make Fernway.</p>
+      <h2 style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>Blog</h2>
       <ul className="rls" style={{ marginTop: 40 }}>
         {posts.map((post) => (
           <li key={post.href}>
