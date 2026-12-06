@@ -1,0 +1,11 @@
+# Agents Testing Org
+
+## Pages
+
+- [Home](https://seo-testing-website.vercel.app/)
+- [About](https://seo-testing-website.vercel.app/about)
+- [Features](https://seo-testing-website.vercel.app/features)
+- [Pricing](https://seo-testing-website.vercel.app/pricing)
+- [Blog](https://seo-testing-website.vercel.app/blog)
+- [Focus habits](https://seo-testing-website.vercel.app/blog/focus-habits)
+- [Plan your week](https://seo-testing-website.vercel.app/blog/plan-your-week)
