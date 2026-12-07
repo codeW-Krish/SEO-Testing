@@ -1,4 +1,8 @@
-export const metadata = { title: "Plan" };
+export const metadata = {
+  title: "How to Plan Your Week in Ten Minutes",
+  description: "Learn how to plan your week in just ten minutes: clear your mind, choose your three priorities, and leave room for the unexpected.",
+  alternates: { canonical: "/blog/plan-your-week" },
+};
 
 export default function PlanYourWeek() {
   return (
