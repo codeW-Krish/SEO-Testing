@@ -1,3 +1,8 @@
+export const metadata = {
+  title: "Fernway Features: Simple Daily Task Planning",
+  description: "Explore Fernway features for focused daily planning: quick capture, morning picks, gentle task carryover, and a calendar view for meetings.",
+  alternates: { canonical: "/features" },
+};
 
 const features = [
   ["⌘", "Quick capture", "From the menu bar or a shortcut"],
