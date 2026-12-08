@@ -1,9 +1,67 @@
 import Link from "next/link";
-export const metadata = { title: "Fernway, a calm weekly planner" };
+export const metadata = {
+  title: "Fernway: Calm Daily Planner for Busy Weeks",
+  description:
+    "Plan a calmer week with Fernway, a simple daily planner for Mac, Windows, and web. Choose three priorities, get one reminder, and focus.",
+  alternates: { canonical: "/" },
+};
+
+const SITE = "https://seo-testing-website.vercel.app";
+
 const organization = {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "Fernway",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${SITE}/#organization`,
+      name: "Fernway",
+      description: "Fernway is a calm planner for a busy week.",
+      url: `${SITE}/`,
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE}/#website`,
+      url: `${SITE}/`,
+      name: "Fernway",
+      description: "Fernway is a calm planner for a busy week.",
+      inLanguage: "en",
+      publisher: { "@id": `${SITE}/#organization` },
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${SITE}/#webpage`,
+      url: `${SITE}/`,
+      name: "Fernway, a calm weekly planner",
+      description:
+        "Fernway is a calm planner for a busy week. Pick three things that matter each day and let the rest wait. Free for one person.",
+      inLanguage: "en",
+      isPartOf: { "@id": `${SITE}/#website` },
+      about: { "@id": `${SITE}/#organization` },
+      mainEntity: { "@id": `${SITE}/#software` },
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": `${SITE}/#software`,
+      name: "Fernway",
+      description:
+        "Fernway is a calm planner for a busy week. Pick three things that matter each day and let the rest wait. Free for one person.",
+      applicationCategory: "ProductivityApplication",
+      operatingSystem: "Mac, Windows, Web",
+      softwareVersion: "2.4",
+      publisher: { "@id": `${SITE}/#organization` },
+      offers: [
+        { "@type": "Offer", name: "Free", price: "0", priceCurrency: "USD", url: `${SITE}/pricing` },
+        {
+          "@type": "Offer",
+          name: "Pro",
+          price: "6",
+          priceCurrency: "USD",
+          url: `${SITE}/pricing`,
+          priceSpecification: { "@type": "UnitPriceSpecification", price: "6", priceCurrency: "USD", unitText: "MONTH" },
+        },
+      ],
+    },
+  ],
 };
 
 const features = [
