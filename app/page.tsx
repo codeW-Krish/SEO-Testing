@@ -1,5 +1,9 @@
 import Link from "next/link";
-export const metadata = { title: "Fernway, a calm weekly planner" };
+export const metadata = {
+  title: "Fernway: Calm Daily Planner for Busy Weeks",
+  description:
+    "Plan three priorities each day with Fernway, a calm daily planner for Mac, Windows, and web. Start free and let the rest wait.",
+};
 const organization = {
   "@context": "https://schema.org",
   "@type": "Organization",
