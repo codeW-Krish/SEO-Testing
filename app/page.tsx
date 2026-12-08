@@ -1,6 +1,6 @@
 import Link from "next/link";
 export const metadata = {
-  title: "Fernway: Calm Daily Planner for Busy Weeks",
+  title: "Fernway: Calm Weekly Planner",
   description:
     "Plan a calmer week with Fernway, a simple daily planner for Mac, Windows, and web. Choose three priorities, get one reminder, and focus.",
   alternates: { canonical: "/" },
