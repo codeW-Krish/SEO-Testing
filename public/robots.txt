@@ -1,11 +1,13 @@
 User-agent: GPTBot
-Disallow: /
+Allow: /
 
 User-agent: ClaudeBot
-Disallow: /
+Allow: /
 
 User-agent: PerplexityBot
-Disallow: /
+Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://seo-testing-website.vercel.app/sitemap.xml
