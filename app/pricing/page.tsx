@@ -2,7 +2,6 @@ import Link from "next/link";
 export const metadata = {
   title: "Pricing | Fernway",
   description: "Fernway is free for one person. Pro adds sync across devices and shared weeks for $6 a month.",
-  robots: { index: false, follow: false },
 };
 
 export default function Pricing() {
