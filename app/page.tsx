@@ -1,9 +1,38 @@
 import Link from "next/link";
-export const metadata = { title: "Fernway, a calm weekly planner" };
+export const metadata = {
+  title: "Fernway, a calm weekly planner",
+  description:
+    "Fernway is a calm planner for a busy week. Pick three things that matter each day and let the rest wait. Free for one person on Mac, Windows and the web.",
+  alternates: { canonical: "/" },
+};
 const organization = {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "Fernway",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://seo-testing-website.vercel.app/#organization",
+      name: "Fernway",
+      url: "https://seo-testing-website.vercel.app/",
+      description:
+        "Fernway is a calm planner for a busy week. Pick three things that matter each day and let the rest wait.",
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://seo-testing-website.vercel.app/#website",
+      url: "https://seo-testing-website.vercel.app/",
+      name: "Fernway",
+      inLanguage: "en",
+      publisher: { "@id": "https://seo-testing-website.vercel.app/#organization" },
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://seo-testing-website.vercel.app/#webpage",
+      url: "https://seo-testing-website.vercel.app/",
+      name: "Fernway, a calm weekly planner",
+      isPartOf: { "@id": "https://seo-testing-website.vercel.app/#website" },
+      about: { "@id": "https://seo-testing-website.vercel.app/#organization" },
+    },
+  ],
 };
 
 const features = [
