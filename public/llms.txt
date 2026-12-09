@@ -1,0 +1,18 @@
+# Fernway, a calm weekly planner
+
+> Fernway is a calm planner for a busy week. Pick three things that matter each day and let the rest wait. Free for one person.
+
+Fernway runs on Mac, Windows and the web. Pro is $6 a month and adds sync on every device, shared weeks and the calendar view.
+
+## Pages
+
+- [Home](https://seo-testing-website.vercel.app/): What Fernway is and how the morning pick works
+- [Features](https://seo-testing-website.vercel.app/features): Quick capture, morning pick, gentle carry over and calendar view
+- [Pricing](https://seo-testing-website.vercel.app/pricing): Free for one person; Pro for $6 a month
+- [About](https://seo-testing-website.vercel.app/about): The small, fully remote team behind Fernway
+
+## Blog
+
+- [Blog](https://seo-testing-website.vercel.app/blog): Short notes on planning a calmer week
+- [How to plan your week in ten minutes](https://seo-testing-website.vercel.app/blog/plan-your-week)
+- [Five focus habits that actually stick](https://seo-testing-website.vercel.app/blog/focus-habits)
