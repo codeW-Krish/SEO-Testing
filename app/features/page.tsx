@@ -1,3 +1,20 @@
+export const metadata = {
+  title: "Features | Fernway",
+  description:
+    "Everything in Fernway, and nothing you will not use: quick capture, the morning pick, gentle carry over and a calendar view beside your three tasks.",
+  alternates: { canonical: "/features" },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://seo-testing-website.vercel.app/features#webpage",
+  url: "https://seo-testing-website.vercel.app/features",
+  name: "Features | Fernway",
+  description: "Everything in Fernway, and nothing you will not use.",
+  isPartOf: { "@id": "https://seo-testing-website.vercel.app/#website" },
+  about: { "@id": "https://seo-testing-website.vercel.app/#organization" },
+};
 
 const features = [
   ["⌘", "Quick capture", "From the menu bar or a shortcut"],
@@ -9,6 +26,7 @@ const features = [
 export default function Features() {
   return (
     <section className="hero">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className="hero__words">
         <h1 className="hero__line">Features</h1>
         <h1 className="hero__sub">Everything in Fernway, and nothing you will not use.</h1>
